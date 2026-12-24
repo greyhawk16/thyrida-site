@@ -1,0 +1,54 @@
+# 2. How the skill was used
+
+Written by Claude Code after the build, from the same session. All times are 2026-12-24, KST.
+
+## What happened, in order
+
+| Time | Step |
+|---|---|
+| 11:10:34 | Checked the installed skills and the skill's version |
+| about 11:10:41 | Loaded `aws-amplify` with Claude Code's Skill tool, then read its reference files |
+| 11:11:29 | Ran the install checks again and saved them as [01-install.md](01-install.md) |
+| after that | Wrote the project settings, the two pages, the styles and the script |
+| by 11:15 | Built the site, tested it in Chrome, and fixed what was wrong |
+
+The commit history starts with the install record, before any app code.
+
+## What was read, and what it shaped
+
+Read in full: `SKILL.md` and, under `references/`, `getting-started.md`, `core-app.md`, `deployment-deploy.md`, `core-routes.md` and `what-not-to-do.md`. The other files were only searched, for how folders and missing pages are served.
+
+| Skill file | What it says | What it shaped |
+|---|---|---|
+| `SKILL.md`, "Gen 3 or Gen 2" | A project with no Amplify files uses Gen 3 | `amplify.jsonc`, with no `amplify.yml` or `amplify/` folder |
+| `SKILL.md`, Critical Rule 2 | Run `npm run build` locally before deploying | The build was run and tested locally |
+| `SKILL.md`, Critical Rule 3 | A production deploy waits for the user's own yes | Nothing was deployed |
+| `getting-started.md`, "Framework Adapters" | Vite needs no adapter and its output is `dist` | The choice of Vite, and `output_directory` in `amplify.jsonc` |
+| `getting-started.md`, "Prerequisites" | Node.js 22 or later; the build service uses Node.js 24 | `engines` in `package.json` (22.12 or later) |
+| `core-app.md`, "amplify.jsonc" | The file's fields, and the rules for app names | `name`, `deploy.install` and `deploy.build` in `amplify.jsonc` |
+| `core-routes.md` | `spa_fallback` is for single-page apps; a route with no `status` is a rewrite | Routes for `/ko` and `/ko/`, and no `spa_fallback` |
+| `core-routes.md`, "Response Headers" | A plain static site cannot set response headers on Amplify | `vite.config.js` puts the Content Security Policy in a `<meta>` tag |
+| `deployment-deploy.md` | Everything not ignored is uploaded, `.env*` files included | `.gitignore` lists `.env*`, `dist/` and `node_modules/` |
+
+`aws amplifygen3 create` normally writes `amplify.jsonc`, but it also creates the app in AWS. No AWS resources were to be made at this stage, so the file was written by hand and Amplify has not checked it yet.
+
+## What the skill did not cover
+
+- Page design, copy, accessibility and the "What leaks if…?" picker
+- Sites with several HTML pages. It does not say whether `/ko/` finds `ko/index.html` by itself, so the routes name the file.
+- A custom page for missing addresses
+- Protection from being shown inside another site's frame. That needs a response header, and a `<meta>` policy cannot do it.
+
+## Checks on the local production build
+
+Run with Chrome at 375 and 1280 pixels wide, on both pages. All 94 checks passed:
+
+- every situation, by mouse and by arrow keys, shows its own answer and no other
+- the text for screen readers changes with the choice (checked in the page, not with a real screen reader)
+- switching language keeps the choice
+- the picker works with JavaScript turned off
+- all pictures load, nothing scrolls sideways, the console is clean, and there are no requests to other sites
+
+Fixed along the way: a TypeScript error, phone pictures cut off at the sides, and a menu item that wrapped onto its own line on narrow screens.
+
+**Not tested:** the site running on Amplify, other browsers, and real phones.
