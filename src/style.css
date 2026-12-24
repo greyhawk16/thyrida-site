@@ -111,7 +111,7 @@ figcaption { margin-top: 10px; font-size: 14px; text-align: center; }
 .steps li { counter-increment: step; position: relative; padding: 18px 0 18px 48px; border-top: 1px solid #1f5f5055; }
 .steps li::before { content: counter(step); position: absolute; left: 0; top: 11px; font-size: 26px; font-weight: 700; color: var(--green); }
 .steps p { margin-top: 4px; }
-.steps a { padding-block: 12px; }
+.steps a, .lead a, footer a { padding-block: 12px; }
 .steps .cert { font-size: 14px; overflow-wrap: anywhere; }
 table { width: 100%; margin-top: 56px; border-collapse: collapse; }
 caption { padding-bottom: 8px; font-size: 19px; font-weight: 700; text-align: left; }
