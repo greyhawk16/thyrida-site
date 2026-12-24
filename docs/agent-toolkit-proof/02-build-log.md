@@ -1,5 +1,7 @@
 # 2. How the skill was used
 
+> Omitted before publication, and marked `[omitted]`: the preview address and the AWS regions.
+
 Written by Claude Code after the build, from the same session. All times are 2026-12-24, KST.
 
 ## What happened, in order
@@ -56,3 +58,5 @@ Fixed along the way: a TypeScript error, phone pictures cut off at the sides, an
 ## Later changes
 
 - 2026-12-24 12:09 KST: the author chose `thyrida` as the Amplify app name. It was `thyrida-site` in `amplify.jsonc`, `package.json` and `package-lock.json` until then. `core-app.md` says the name appears in the site's address and cannot be changed after the app is created. Still not deployed.
+- 2026-12-24 12:10 to 12:11 KST: first deployment, to **preview** only, after the author approved it. Following `getting-started.md`, `aws amplifygen3 app list` and `app get --app thyrida` showed no app with that name. Then `aws amplifygen3 deploy --env preview` created the app and its IAM roles, built the site and printed the address: [omitted]. The region is [omitted], because the CLI answered that Amplify is not available in [omitted]. Production has no deployment.
+- 2026-12-24, right after that: the same 94 checks passed on the live preview, in Chrome at both widths. `/`, `/ko/` and `/ko` answer 200 with the right page, so the hand-written `amplify.jsonc` and its routes work. An unknown address answers 404 with the plain text `Not Found`. `aws amplifygen3 logs-config get` shows that no access logs are set up for preview. The "Not tested" line above still holds for other browsers and real phones.
