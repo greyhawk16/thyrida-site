@@ -1,7 +1,7 @@
 {
   // Amplify Gen 3 settings. Written by hand from the aws-amplify skill's
   // core-app.md: `aws amplifygen3 create` would also create the app in AWS.
-  "name": "thyrida-site",
+  "name": "thyrida",
   "deploy": {
     "install": "npm ci",
     "build": "npm run build",
