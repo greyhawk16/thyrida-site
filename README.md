@@ -2,7 +2,7 @@
 
 The introduction site for **Thyrida** (티리다, "tee-ree-da"), an Android messenger for talking only with people you invite.
 
-> **Thyrida is still being tested.** A test build is available on the [releases page](https://github.com/greyhawk16/thyrida/releases), but nobody should use it for real conversations yet. This repository holds the site only, not the messenger.
+> **Thyrida is still being tested.** A test build is available on the [releases page](https://github.com/greyhawk16/thyrida/releases), but nobody should use it for real conversations yet. This repository holds the site only. The messenger's source code is at [greyhawk16/thyrida](https://github.com/greyhawk16/thyrida).
 
 The main part is **What leaks if…?** Pick a situation, such as a lost phone or a seized server, and see what the attacker gets, what they do not get, and which of the three parts of the key they hold. It also says plainly where the app cannot protect you.
 
