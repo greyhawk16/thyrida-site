@@ -1,5 +1,3 @@
-import './style.css';
-
 // The picker itself is plain HTML and CSS (see "Picker" in style.css), so it
 // works without this file. This adds a screen reader announcement, links to a
 // single situation (#leak-server), and keeps the choice when switching language.
