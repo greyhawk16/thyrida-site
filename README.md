@@ -11,6 +11,8 @@ The main part is **What leaks if…?** Pick a situation, such as a lost phone or
 - Works with a keyboard and without JavaScript
 - No backend, sign-in, cookies, analytics or requests to other sites
 
+**Live site:** https://thyrida.amplify.app
+
 ## Run it
 
 You need Node.js 22.12 or later.
