@@ -54,3 +54,7 @@ Claude Code wrote this site's code, using the `aws-amplify` skill from the Agent
 ## Where the content came from
 
 Most of the copy, the app screenshots and the message diagram come from an earlier draft of this site that was never published. The diagram was recolored. The page design, the code and the "What leaks if…?" section are new. Names and messages in the screenshots are examples.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The [Thyrida messenger](https://github.com/greyhawk16/thyrida) is a separate project under AGPL-3.0.
