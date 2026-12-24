@@ -1,0 +1,15 @@
+{
+  // Amplify Gen 3 settings. Written by hand from the aws-amplify skill's
+  // core-app.md: `aws amplifygen3 create` would also create the app in AWS.
+  "name": "thyrida-site",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // Two real pages, not a single-page app, so there is no spa_fallback.
+  "routes": {
+    "/ko": { "to": "/ko/index.html" },
+    "/ko/": { "to": "/ko/index.html" }
+  }
+}
