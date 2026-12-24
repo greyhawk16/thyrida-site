@@ -1,4 +1,4 @@
-# Thyrida site
+# Thyrida
 
 The introduction site for **Thyrida** (티리다, "tee-ree-da"), an Android messenger for talking only with people you invite.
 

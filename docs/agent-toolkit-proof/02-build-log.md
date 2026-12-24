@@ -52,3 +52,7 @@ Run with Chrome at 375 and 1280 pixels wide, on both pages. All 94 checks passed
 Fixed along the way: a TypeScript error, phone pictures cut off at the sides, and a menu item that wrapped onto its own line on narrow screens.
 
 **Not tested:** the site running on Amplify, other browsers, and real phones.
+
+## Later changes
+
+- 2026-12-24 12:09 KST: the author chose `thyrida` as the Amplify app name. It was `thyrida-site` in `amplify.jsonc`, `package.json` and `package-lock.json` until then. `core-app.md` says the name appears in the site's address and cannot be changed after the app is created. Still not deployed.
